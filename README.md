@@ -1,1 +1,1 @@
-# ffguild
+# ffguildglorypro
